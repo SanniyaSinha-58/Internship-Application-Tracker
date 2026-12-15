@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1>InternTrack</h1>
+                <p>Manage your internship journey in one place.</p>
+            </div>
+            <button id="addBtn">+ Add Application</button>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Applications</h3>
+                <p id="totalCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Applied</h3>
+                <p id="appliedCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Interviews</h3>
+                <p id="interviewCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Selected</h3>
+                <p id="selectedCount">0</p>
+            </div>
+        </section>
+
+        <section class="applications">
+            <div class="section-header">
+                <h2>My Applications</h2>
+                <div class="filters">
+                    <input type="text" id="searchInput"
+                        placeholder="Search company...">
+                    <select id="statusFilter">
+                        <option value="All">All Status</option>
+                        <option value="Applied">Applied</option>
+                        <option value="Interview">Interview</option>
+                        <option value="Selected">Selected</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Role</th>
+                            <th>Date Applied</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="applicationList">
+                    </tbody>
+                </table>
+            </div>
+            <p id="emptyMessage">No applications yet. Add your first one!</p>
+        </section>
+    </div>
+
+    <div id="applicationModal" class="modal">
+        <div class="modal-content">
+            <span id="closeBtn" class="close">&times;</span>
+            <h2 id="modalTitle">Add Application</h2>
+
+            <form id="applicationForm">
+                <input type="hidden" id="editId">
+
+                <label>Company Name</label>
+                <input type="text" id="company" required
+                    placeholder="e.g. Google">
+
+                <label>Job Role</label>
+                <input type="text" id="role" required
+                    placeholder="e.g. Software Developer Intern">
+
+                <label>Date Applied</label>
+                <input type="date" id="dateApplied" required>
+
+                <label>Application Status</label>
+                <select id="status">
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Selected">Selected</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <button type="submit" class="save-btn">Save Application</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
