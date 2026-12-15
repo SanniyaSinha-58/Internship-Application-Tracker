@@ -33,8 +33,8 @@ Add the actual technologies used in this project.
 ![Dashboard](dashboard.png)
 
 ### Add Application Form
-![add-application]
-(add_application.png)
+![Add Application]
+(add-application.png)
 
 ## Author
 Sanniya Sinha
