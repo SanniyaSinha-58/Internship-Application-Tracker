@@ -1,5 +1,5 @@
 
-# Internship Application Tracker
+# Internship Application Tracker 
 
 A web-based application designed to help students organize and manage their internship applications in one place.
 
