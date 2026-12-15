@@ -27,5 +27,14 @@ Add the actual technologies used in this project.
 - Dashboard with application statistics.
 - Search and filtering options.
 
+## Screenshots
+
+## Dashboard
+![Dashboard](dashboard.png)
+
+### Add Application Form
+![Add Application]
+(add_application.png)
+
 ## Author
 Sanniya Sinha
