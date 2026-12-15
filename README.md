@@ -33,7 +33,7 @@ Add the actual technologies used in this project.
 ![Dashboard](dashboard.png)
 
 ### Add Application Form
-![Add Application]
+![add-application]
 (add_application.png)
 
 ## Author
